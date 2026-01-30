@@ -1,16 +1,16 @@
 {
     "logo": {
         "url": "/images/logo-white.svg",
-        "altText": "Logo light",
+        "altText": "Kalles logo",
         "type": "ImageBlock"
     },
-    "text": "A description of your brand",
+    "text": "Modern fashion essentials inspired by the Kalles aesthetic.",
     "primaryLinks": {
-        "title": "Product",
+        "title": "Shop",
         "links": [
             {
-                "label": "Features",
-                "altText": "Features page",
+                "label": "New Arrivals",
+                "altText": "New arrivals",
                 "url": "/",
                 "icon": "arrowRight",
                 "iconPosition": "right",
@@ -18,15 +18,15 @@
                 "type": "Link"
             },
             {
-                "label": "Pricing",
-                "url": "/pricing",
+                "label": "Best Sellers",
+                "url": "/",
                 "icon": "arrowRight",
                 "iconPosition": "right",
                 "style": "secondary",
                 "type": "Link"
             },
             {
-                "label": "Documentation",
+                "label": "Accessories",
                 "url": "/",
                 "icon": "arrowRight",
                 "iconPosition": "right",
@@ -37,20 +37,20 @@
         "type": "FooterLinksGroup"
     },
     "secondaryLinks": {
-        "title": "Company",
+        "title": "Support",
         "links": [
             {
-                "label": "Careers",
-                "altText": "careers page",
-                "url": "/careers",
+                "label": "Shipping & Returns",
+                "altText": "Shipping and returns",
+                "url": "/",
                 "icon": "arrowRight",
                 "iconPosition": "right",
                 "style": "secondary",
                 "type": "Link"
             },
             {
-                "label": "Blog",
-                "url": "/blog",
+                "label": "Contact",
+                "url": "/",
                 "icon": "arrowRight",
                 "iconPosition": "right",
                 "style": "secondary",
@@ -61,27 +61,21 @@
     },
     "socialLinks": [
         {
-            "altText": "GitHub link",
-            "url": "https://github.com/netlify",
-            "icon": "github",
+            "altText": "Instagram link",
+            "url": "https://www.instagram.com/",
+            "icon": "instagram",
             "type": "Social"
         },
         {
-            "altText": "Twitter link",
-            "url": "https://twitter.com/netlify",
-            "icon": "twitter",
+            "altText": "Pinterest link",
+            "url": "https://www.pinterest.com/",
+            "icon": "reddit",
             "type": "Social"
         },
         {
-            "altText": "LinkedIn link",
-            "url": "https://www.linkedin.com/company/netlify",
-            "icon": "linkedin",
-            "type": "Social"
-        },
-        {
-            "altText": "Email link",
-            "url": "/",
-            "icon": "mail",
+            "altText": "TikTok link",
+            "url": "https://www.tiktok.com/",
+            "icon": "youtube",
             "type": "Social"
         }
     ],
@@ -103,7 +97,7 @@
             "type": "Link"
         }
     ],
-    "copyrightText": "Powered by [Netlify](https://www.netlify.com/)\n",
+    "copyrightText": "© 2024 Kalles Theme Clone. All rights reserved.\n",
     "colors": "bg-dark-fg-light",
     "type": "Footer"
 }
